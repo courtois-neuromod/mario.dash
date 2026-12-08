@@ -1,0 +1,22 @@
+{
+  "title": "CNeuroMod mario player",
+  "notice_html": "The videos are replays of <cite>Super Mario Bros.</cite> (&copy; Nintendo), played by the participants, shown only to illustrate a scientific study. Captions are the descriptions of the annotated game events.",
+  "selectors": ["group", "segment", "subject", "run"],
+  "tracks": ["levels", "captions", "kills", "damage", "deaths", "coins", "powerups", "cleared", "left", "right", "up", "down", "jump", "run"],
+  "text_tracks": ["captions"],
+  "lanes": {"buttons": true},
+  "button_tracks": ["left", "right", "up", "down", "jump", "run"],
+  "video_events": {
+    "subtitle": "captions",
+    "label": "levels",
+    "flash": [
+      {"track": "kills", "text": "KILL"},
+      {"track": "damage", "text": "HIT"},
+      {"track": "deaths", "text": "DEATH"},
+      {"track": "coins", "text": "COIN"},
+      {"track": "powerups", "text": "POWER-UP"},
+      {"track": "cleared", "text": "CLEAR"}
+    ]
+  },
+  "default_parcel": 174
+}
