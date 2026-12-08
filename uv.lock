@@ -412,7 +412,7 @@ wheels = [
 [[package]]
 name = "cndash"
 version = "0.7.0"
-source = { git = "https://github.com/courtois-neuromod/cneuromod.dash.code?rev=861f5fa4b22df982e1cdd441a0d25f31ed77871d#861f5fa4b22df982e1cdd441a0d25f31ed77871d" }
+source = { git = "https://github.com/courtois-neuromod/cneuromod.dash.code?rev=38d32bdafd9c24ad4092de68e5e939cb11b9e596#38d32bdafd9c24ad4092de68e5e939cb11b9e596" }
 dependencies = [
     { name = "airoh", extra = ["datalad"] },
     { name = "brainsprite" },
@@ -1262,7 +1262,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "airoh", extras = ["datalad"], specifier = ">=0.6.0" },
-    { name = "cndash", git = "https://github.com/courtois-neuromod/cneuromod.dash.code?rev=861f5fa4b22df982e1cdd441a0d25f31ed77871d" },
+    { name = "cndash", git = "https://github.com/courtois-neuromod/cneuromod.dash.code?rev=38d32bdafd9c24ad4092de68e5e939cb11b9e596" },
     { name = "invoke" },
     { name = "pandas", specifier = ">=3.1.2" },
     { name = "pytest" },

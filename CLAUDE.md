@@ -15,8 +15,8 @@ own CLAUDE.md). All inputs are registered-access CNeuroMod data.
 exist; `fetch`, `run` and `run-demo` work for sub-01. The full bundle holds
 `sub01-ses001-run01` (World 1-1), `sub01-ses001-run02` (World 1-2), `sub01-ses003-run02`
 (World 4-1) and `sub01-ses003-run05` (World 5-1), discovery runs of a single level each. The
-demo has four 60 s clips, one per level (see `demo.clips`). cndash is pinned at `861f5fa`
-(`_part-mag` BOLD sidecars). `mario/bids` is used at commit `7f74b5b` (the event vocabulary
+demo has four 60 s clips, one per level (see `demo.clips`). cndash is pinned at `38d32bd`
+(`_part-mag` BOLD sidecars, subtitle at the top of the frame). `mario/bids` is used at commit `7f74b5b` (the event vocabulary
 below). Scene annotations (mario.scenes) are deliberately not used yet.
 
 ## mario decisions
@@ -35,7 +35,8 @@ below). Scene annotations (mario.scenes) are deliberately not used yet.
   `captions` (below), points `kills` (`EnemyDefeated/*`), `damage` (`PlayerDamaged`), `deaths`
   (`PlayerDied/*`), `coins` (`ItemCollected/Coin`), `powerups` (`ItemCollected/Powerup`),
   `cleared` (`LevelCompleted`), and the buttons `left right up down jump run` (interval,
-  `Action/*`). The player draws the captions as the karaoke subtitle and the parcel-lane ticker
+  `Action/*`). The player draws the captions as the karaoke subtitle, at the top of the frame
+  (`subtitle_position`: the action is at the bottom), and the parcel-lane ticker
   (`text_tracks`), the level as the chip, the buttons in cndash's button lane, and KILL / HIT /
   DEATH / COIN / POWER-UP / CLEAR badges.
 - Captions (`analysis/captions.py`, settings in `dataset.captions` of invoke.yaml): the events

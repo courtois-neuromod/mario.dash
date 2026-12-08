@@ -8,6 +8,7 @@
   "button_tracks": ["left", "right", "up", "down", "jump", "run"],
   "video_events": {
     "subtitle": "captions",
+    "subtitle_position": "top",
     "label": "levels",
     "flash": [
       {"track": "kills", "text": "KILL"},
